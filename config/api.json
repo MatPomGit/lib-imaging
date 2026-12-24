@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "com.matpom.imaging",
+  "api_version": "0.1.0",
+  "stability": "experimental",
+  "public_entrypoints": [
+    "MatPom.Imaging.Editor.FrameFinishing.ExportGrade",
+    "MatPom.Imaging.Editor.FrameFinishing.Verify",
+    "MatPom.Imaging.Editor.NeuralFinishing.ExportOnnx",
+    "MatPom.Imaging.Editor.NeuralFinishing.RunFrame"
+  ],
+  "serialization_contracts": [
+    "finish.json with operation, source receipt SHA-256, grade values or ONNX model SHA-256/import dependency hash/license/backend/scale/version",
+    "Cinematic PNG receipt schema 1 with per-frame hashes; derivative fingerprint is SHA-256 of finish.json"
+  ],
+  "breaking_change_policy": "major_version_with_migration_guide",
+  "deprecation_policy": "documented_before_removal",
+  "runtime_requirements": [
+    "Unity Editor 6000.7",
+    "com.matpom.cinematic 0.2.0",
+    "com.unity.ai.inference 2.4.1"
+  ]
+}

@@ -1,0 +1,18 @@
+schema_version: 1
+template_version: "1.0.0"
+repository_type: lib
+component_id: lib-imaging
+programme: null
+owner: MatPomGit
+updated: 2026-12-24
+lifecycle: development
+evidence_status: not_run
+device_validation_status: not_run
+pages_status: not_configured
+release_status: not_released
+source_version: 0.1.0
+next_action: clean_import_editmode_and_onnx_acceptance
+blockers:
+  - unity_editmode_and_clean_import
+  - licensed_model_and_visual_acceptance
+  - verify_third_party_rights_and_release_approval

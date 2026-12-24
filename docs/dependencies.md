@@ -1,0 +1,3 @@
+# Zależności
+
+Unity Editor 6000.7, `com.matpom.cinematic` 0.2.0 (własność wspólnego receipt), `com.unity.ai.inference` 2.4.1. Projekt konsumenta przypina oba Git SHA i lockfile. [Sentis](https://docs.unity3d.com/Packages/com.unity.ai.inference@2.4/manual/index.html), [Worker](https://docs.unity3d.com/Packages/com.unity.ai.inference@2.4/manual/create-an-engine.html), [Tensor](https://docs.unity3d.com/Packages/com.unity.ai.inference@2.4/api/Unity.InferenceEngine.Tensor-1.html). Brak automatycznego pobierania modeli lub aktywacji usług; przegląd licencji importowanego modelu i zależności przed dystrybucją. Pakiet Imaging jest opcjonalny dla Cinematic; zależność Sentis instalowana tylko z Imaging.
