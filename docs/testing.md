@@ -1,0 +1,3 @@
+# Testy
+
+`python scripts/validate_repository.py --phase scaffold`; `python -m unittest discover -s tests -v`. Testy Editor (NOT_RUN): pochodna PNG zachowuje master, odrzucenie uszkodzenia, modyfikacji metadata i anulowanie; CPU identity graph sprawdza kolejność RGB/osi i zachowanie alfa, odrzucenie niewłaściwego kształtu; nieprawidłowy zakres wyjścia odrzucony. Grafy syntetyczne nie są modelami odszumiania. W konsumenckim Unity wykonaj pełne testy importu obu pakietów, potem na Windows porównaj krótki neutralny klip w CPU/GPU z licencjonowanym modelem. Odbiór rzeczywisty: NOT_RUN. Nie przypisujemy syntetycznym grafom jakości modelu produkcyjnego.

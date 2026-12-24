@@ -1,0 +1,6 @@
+{
+  "name": "MatPom.Imaging.Editor",
+  "rootNamespace": "MatPom.Imaging.Editor",
+  "references": ["MatPom.Cinematic.Editor", "Unity.InferenceEngine"],
+  "includePlatforms": ["Editor"]
+}

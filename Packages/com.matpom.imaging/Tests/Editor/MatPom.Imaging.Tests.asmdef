@@ -1,0 +1,7 @@
+{
+  "name": "MatPom.Imaging.Tests",
+  "references": ["MatPom.Imaging.Editor", "MatPom.Cinematic.Editor", "Unity.InferenceEngine"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

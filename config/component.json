@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "template_version": "1.0.0",
+  "type": "lib",
+  "component_id": "lib-imaging",
+  "display_name": "MatPom Imaging",
+  "version": "0.1.0",
+  "release_status": "development",
+  "owner": "MatPomGit",
+  "license_spdx": "Apache-2.0",
+  "language": "C#",
+  "distribution_kind": "upm",
+  "package_identifier": "com.matpom.imaging",
+  "source_paths": [
+    "Packages/com.matpom.imaging"
+  ],
+  "api_contract": "config/api.json",
+  "dependencies": [
+    {
+      "name": "com.matpom.cinematic",
+      "version": "0.2.0"
+    },
+    {
+      "name": "com.unity.ai.inference",
+      "version": "2.4.1"
+    }
+  ],
+  "peer_dependencies": [
+    {
+      "name": "Unity",
+      "version": "6000.7"
+    }
+  ],
+  "consumers": [],
+  "supported_platforms": [
+    "Unity Editor 6000.7 Windows"
+  ],
+  "compatibility": [
+    {
+      "environment": "Unity Editor 6000.7, Sentis 2.4.1",
+      "status": "NOT_RUN"
+    }
+  ],
+  "repository_url": "https://github.com/MatPomGit/lib-imaging",
+  "documentation_url": "https://github.com/MatPomGit/lib-imaging/tree/main/docs",
+  "published_package_url": null,
+  "dependency_lockfiles": []
+}
